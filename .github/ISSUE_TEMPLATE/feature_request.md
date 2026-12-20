@@ -1,20 +1,21 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
-title: ''
-labels: ''
+name: Feature Request (FEAT)
+about: Đềxuất một tính năng sản phẩm mới
+title: '[FEAT] '
+labels: ['feature', 'needs-analysis']
 assignees: ''
-
 ---
-
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
-
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
-
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
-
-**Additional context**
-Add any other context or screenshots about the feature request here.
+## NEED liên quan
+- NEED ID: <!-- vd: NEED-01 -->
+- Mô tả NEED: <!-- tóm tắt 1-2 câu -->
+## Mô tả FEAT
+<!-- Mô tả tính năng: hệ thống cần có khả năng gì? -->
+## Stakeholder được hưởng lợi
+<!-- Ai sẽ dùng tính năng này? -->
+## Tiêu chí chấp nhận (Acceptance Criteria)
+- [ ] <!-- Tiêu chí 1 -->
+- [ ] <!-- Tiêu chí 2 -->
+## Phân loại Kano
+<!-- Basic / Performance / Delighter -->
+## Phụ thuộc (Dependencies)
+<!-- FEAT này phụ thuộc vào FEAT nào khác? -->
